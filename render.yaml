@@ -1,0 +1,26 @@
+# Render.com Blueprint — deploy with: New + > Blueprint, then point it at this repo.
+services:
+  - type: web
+    name: hollywood-pictures
+    runtime: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    envVars:
+      - key: APP_KEY
+        sync: false          # paste the base64:... key in the Render dashboard
+      - key: APP_ENV
+        value: production
+      - key: APP_DEBUG
+        value: "false"
+      - key: APP_URL
+        sync: false          # set to your https://...onrender.com URL after first deploy
+      - key: LOG_CHANNEL
+        value: stderr
+      - key: SESSION_DRIVER
+        value: file
+      - key: CACHE_STORE
+        value: file
+      - key: QUEUE_CONNECTION
+        value: sync
+      - key: DB_CONNECTION
+        value: sqlite
