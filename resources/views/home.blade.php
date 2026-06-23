@@ -3,7 +3,7 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Hollywood Pictures — Memories That Last</title>
+    <title>Photos Myrtle — Memories That Last</title>
     <meta name="description" content="Award-winning souvenir photography capturing the essence of memorable experiences at hospitality venues, beaches and national parks.">
 
     {{-- Fonts --}}
@@ -49,8 +49,8 @@
     <div class="mx-auto max-w-7xl px-6">
         <div class="flex items-center justify-between h-20">
             <a href="#top" class="flex flex-col leading-none">
-                <span class="font-serif text-2xl font-semibold tracking-wide">Hollywood</span>
-                <span class="text-[10px] tracking-mega uppercase text-gold -mt-1">Pictures</span>
+                <span class="font-serif text-2xl font-semibold tracking-wide">Photos</span>
+                <span class="text-[10px] tracking-mega uppercase text-gold -mt-1">Myrtle</span>
             </a>
 
             <nav class="hidden lg:flex items-center gap-8 text-sm font-medium">
@@ -102,7 +102,7 @@
     <div class="relative z-10 px-6 max-w-4xl">
         <p class="text-xs sm:text-sm tracking-mega uppercase text-gold mb-6">Award-Winning Souvenir Photography</p>
         <h1 class="font-serif text-5xl sm:text-7xl md:text-8xl font-semibold leading-none mb-6">Memories<br><span class="italic text-gold">that last</span></h1>
-        <p class="max-w-xl mx-auto text-base sm:text-lg text-cream/85 font-light mb-10">Capturing the essence of your most memorable experiences — at the table, on the beach and across the mountains.</p>
+        <p class="max-w-xl mx-auto text-base sm:text-lg text-cream/85 font-light mb-10">Capturing the essence of your most memorable experiences along the Grand Strand — at the table, on the boardwalk and across the Myrtle Beach shoreline.</p>
         <div class="flex flex-col sm:flex-row gap-4 justify-center">
             <a href="#contact"   class="px-8 py-3.5 rounded-full bg-gold text-ink font-medium hover:bg-cream transition">Book Today</a>
             <a href="#portfolio" class="px-8 py-3.5 rounded-full border border-cream/50 text-cream font-medium hover:bg-cream hover:text-ink transition">View Portfolio</a>
@@ -121,9 +121,9 @@
 <section id="about" class="py-24 sm:py-32 bg-cream">
     <div class="mx-auto max-w-6xl px-6 grid md:grid-cols-2 gap-14 items-center">
         <div class="relative">
-            <img src="https://images.unsplash.com/photo-1554048612-b6a482bc67e5?auto=format&fit=crop&w=900&q=80" alt="Photographer at work" class="rounded-2xl shadow-2xl w-full object-cover aspect-[4/5]">
+            <img src="{{ asset('images/my-photo-logo.jpeg') }}" alt="MY Photo logo" class="rounded-2xl shadow-2xl w-full h-auto object-contain">
             <div class="absolute -bottom-6 -right-6 bg-ink text-cream rounded-2xl px-8 py-6 shadow-xl hidden sm:block">
-                <p class="font-serif text-4xl font-semibold text-gold">15+</p>
+                <p class="font-serif text-4xl font-semibold text-gold">5+</p>
                 <p class="text-xs uppercase tracking-widest text-cream/70">Years of moments</p>
             </div>
         </div>
@@ -131,7 +131,7 @@
             <p class="text-xs tracking-mega uppercase text-golddk mb-4">Who We Are</p>
             <h2 class="font-serif text-4xl sm:text-5xl font-semibold leading-tight mb-6">The award-winning souvenir photography company.</h2>
             <p class="text-lg text-ink/70 font-light leading-relaxed mb-5">We strive to create memorable moments together and make an impact in each and everyone's journey. Our foundation is our customers' loyalty.</p>
-            <p class="text-ink/60 leading-relaxed mb-8">From hospitality venues and beachfront resorts to mountain national parks, our photographers are there to capture the moments that matter — and turn them into keepsakes you'll treasure forever.</p>
+            <p class="text-ink/60 leading-relaxed mb-8">From hospitality venues and beachfront resorts to the Myrtle Beach boardwalk and oceanfront, our photographers are there to capture the moments that matter — and turn them into keepsakes you'll treasure forever.</p>
             <a href="#contact" class="inline-flex items-center gap-2 font-medium text-ink border-b-2 border-gold pb-1 hover:text-gold transition">
                 Let's work together
                 <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5 21 12m0 0-7.5 7.5M21 12H3"/></svg>
@@ -197,21 +197,21 @@
 </section>
 
 {{-- ============================ PARTNERS (marquee) ============================ --}}
-<section id="partners" class="py-20 bg-coal text-cream overflow-hidden">
-    <div class="mx-auto max-w-7xl px-6 text-center mb-12">
-        <p class="text-xs tracking-mega uppercase text-gold mb-3">Our Partners</p>
-        <h2 class="font-serif text-3xl sm:text-4xl font-semibold">Trusted by the hospitality industry</h2>
-    </div>
+{{--<section id="partners" class="py-20 bg-coal text-cream overflow-hidden">--}}
+{{--    <div class="mx-auto max-w-7xl px-6 text-center mb-12">--}}
+{{--        <p class="text-xs tracking-mega uppercase text-gold mb-3">Our Partners</p>--}}
+{{--        <h2 class="font-serif text-3xl sm:text-4xl font-semibold">Trusted by the hospitality industry</h2>--}}
+{{--    </div>--}}
 
-    <div class="relative">
-        <div class="marquee-track flex w-max animate-marquee gap-16 items-center opacity-70">
-            @php $partners = ['Oceanfront Resort','The Grand Hotel','Beachcomber','Pinnacle Lodge','Marina Bay','Sunset Grille','Coastal Inn','Summit Parks','Harbor House','Azure Spa']; @endphp
-            @foreach (array_merge($partners, $partners) as $p)
-                <span class="font-serif text-2xl sm:text-3xl whitespace-nowrap text-cream/80">{{ $p }}</span>
-            @endforeach
-        </div>
-    </div>
-</section>
+{{--    <div class="relative">--}}
+{{--        <div class="marquee-track flex w-max animate-marquee gap-16 items-center opacity-70">--}}
+{{--            @php $partners = ['Oceanfront Resort','The Grand Hotel','Beachcomber','Pinnacle Lodge','Marina Bay','Sunset Grille','Coastal Inn','Summit Parks','Harbor House','Azure Spa']; @endphp--}}
+{{--            @foreach (array_merge($partners, $partners) as $p)--}}
+{{--                <span class="font-serif text-2xl sm:text-3xl whitespace-nowrap text-cream/80">{{ $p }}</span>--}}
+{{--            @endforeach--}}
+{{--        </div>--}}
+{{--    </div>--}}
+{{--</section>--}}
 
 {{-- ============================ AWARDS / MEMBERSHIPS ============================ --}}
 <section class="py-20 bg-cream">
@@ -237,25 +237,25 @@
 </section>
 
 {{-- ============================ NEWSLETTER ============================ --}}
-<section id="newsletter" class="py-24 bg-ink text-cream">
-    <div class="mx-auto max-w-3xl px-6 text-center">
-        <p class="text-xs tracking-mega uppercase text-gold mb-4">Stay in the picture</p>
-        <h2 class="font-serif text-4xl sm:text-5xl font-semibold mb-4">Get <span class="text-gold">10% off</span> your first photoshoot</h2>
-        <p class="text-cream/60 mb-10">Join our newsletter for exclusive offers, behind-the-scenes moments and early access to seasonal sessions.</p>
+{{--<section id="newsletter" class="py-24 bg-ink text-cream">--}}
+{{--    <div class="mx-auto max-w-3xl px-6 text-center">--}}
+{{--        <p class="text-xs tracking-mega uppercase text-gold mb-4">Stay in the picture</p>--}}
+{{--        <h2 class="font-serif text-4xl sm:text-5xl font-semibold mb-4">Get <span class="text-gold">10% off</span> your first photoshoot</h2>--}}
+{{--        <p class="text-cream/60 mb-10">Join our newsletter for exclusive offers, behind-the-scenes moments and early access to seasonal sessions.</p>--}}
 
-        @if (session('subscribed'))
-            <div class="mb-6 rounded-full bg-gold/15 text-gold px-6 py-3 text-sm">{{ session('subscribed') }}</div>
-        @endif
+{{--        @if (session('subscribed'))--}}
+{{--            <div class="mb-6 rounded-full bg-gold/15 text-gold px-6 py-3 text-sm">{{ session('subscribed') }}</div>--}}
+{{--        @endif--}}
 
-        <form action="{{ route('subscribe') }}" method="POST" class="flex flex-col sm:flex-row gap-3 max-w-xl mx-auto">
-            @csrf
-            <input type="email" name="email" required placeholder="your@email.com"
-                   class="flex-1 px-6 py-3.5 rounded-full bg-coal text-cream placeholder-cream/40 ring-1 ring-white/10 focus:ring-gold focus:outline-none">
-            <button class="px-8 py-3.5 rounded-full bg-gold text-ink font-medium hover:bg-cream transition whitespace-nowrap">Claim 10% Off</button>
-        </form>
-        @error('email') <p class="mt-3 text-sm text-red-400">{{ $message }}</p> @enderror
-    </div>
-</section>
+{{--        <form action="{{ route('subscribe') }}" method="POST" class="flex flex-col sm:flex-row gap-3 max-w-xl mx-auto">--}}
+{{--            @csrf--}}
+{{--            <input type="email" name="email" required placeholder="your@email.com"--}}
+{{--                   class="flex-1 px-6 py-3.5 rounded-full bg-coal text-cream placeholder-cream/40 ring-1 ring-white/10 focus:ring-gold focus:outline-none">--}}
+{{--            <button class="px-8 py-3.5 rounded-full bg-gold text-ink font-medium hover:bg-cream transition whitespace-nowrap">Claim 10% Off</button>--}}
+{{--        </form>--}}
+{{--        @error('email') <p class="mt-3 text-sm text-red-400">{{ $message }}</p> @enderror--}}
+{{--    </div>--}}
+{{--</section>--}}
 
 {{-- ============================ CONTACT ============================ --}}
 <section id="contact" class="py-24 sm:py-32 bg-cream">
@@ -266,51 +266,51 @@
             <p class="text-ink/60 leading-relaxed mb-10">Whether you're a hospitality partner or planning a personal shoot, we'd love to hear from you.</p>
 
             <ul class="space-y-5 text-sm">
-                <li class="flex items-center gap-4">
-                    <span class="w-10 h-10 rounded-full bg-ink text-gold flex items-center justify-center shrink-0">
-                        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M21.75 6.75v10.5a2.25 2.25 0 0 1-2.25 2.25h-15a2.25 2.25 0 0 1-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0 0 19.5 4.5h-15a2.25 2.25 0 0 0-2.25 2.25m19.5 0v.243a2.25 2.25 0 0 1-1.07 1.916l-7.5 4.615a2.25 2.25 0 0 1-2.36 0L3.32 8.91a2.25 2.25 0 0 1-1.07-1.916V6.75"/></svg>
-                    </span>
-                    <a href="mailto:contact@thehollywoodpictures.com" class="hover:text-gold transition">contact@thehollywoodpictures.com</a>
-                </li>
+{{--                <li class="flex items-center gap-4">--}}
+{{--                    <span class="w-10 h-10 rounded-full bg-ink text-gold flex items-center justify-center shrink-0">--}}
+{{--                        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M21.75 6.75v10.5a2.25 2.25 0 0 1-2.25 2.25h-15a2.25 2.25 0 0 1-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0 0 19.5 4.5h-15a2.25 2.25 0 0 0-2.25 2.25m19.5 0v.243a2.25 2.25 0 0 1-1.07 1.916l-7.5 4.615a2.25 2.25 0 0 1-2.36 0L3.32 8.91a2.25 2.25 0 0 1-1.07-1.916V6.75"/></svg>--}}
+{{--                    </span>--}}
+{{--                    <a href="mailto:contact@thehollywoodpictures.com" class="hover:text-gold transition">contact@thehollywoodpictures.com</a>--}}
+{{--                </li>--}}
                 <li class="flex items-center gap-4">
                     <span class="w-10 h-10 rounded-full bg-ink text-gold flex items-center justify-center shrink-0">
                         <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 0 0 2.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.38a12.035 12.035 0 0 1-7.143-7.143c-.162-.441.004-.928.38-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 0 0-1.091-.852H4.5A2.25 2.25 0 0 0 2.25 4.5v2.25Z"/></svg>
                     </span>
-                    <a href="tel:+18434270500" class="hover:text-gold transition">(843) 427-0500</a>
+                    <a href="tel:+18438000030" class="hover:text-gold transition">+1 (843) 800-0030</a>
                 </li>
                 <li class="flex items-center gap-4">
                     <span class="w-10 h-10 rounded-full bg-ink text-gold flex items-center justify-center shrink-0">
                         <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15 10.5a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z"/><path stroke-linecap="round" stroke-linejoin="round" d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1 1 15 0Z"/></svg>
                     </span>
-                    <span>2411 N Oak Street, 307k, Myrtle Beach, SC, 29577</span>
+                    <span>5301 S kings hwy, Myrtle Beach, SC 29575</span>
                 </li>
             </ul>
         </div>
 
-        <div class="bg-white rounded-2xl shadow-xl p-8 sm:p-10">
-            @if (session('contacted'))
-                <div class="mb-6 rounded-xl bg-gold/15 text-golddk px-5 py-3 text-sm">{{ session('contacted') }}</div>
-            @endif
-            <form action="{{ route('contact') }}" method="POST" class="space-y-5">
-                @csrf
-                <div>
-                    <label class="block text-xs uppercase tracking-widest text-ink/50 mb-2">Name</label>
-                    <input type="text" name="name" value="{{ old('name') }}" required class="w-full px-4 py-3 rounded-lg bg-cream/60 ring-1 ring-ink/10 focus:ring-gold focus:outline-none">
-                    @error('name') <p class="mt-1 text-xs text-red-500">{{ $message }}</p> @enderror
-                </div>
-                <div>
-                    <label class="block text-xs uppercase tracking-widest text-ink/50 mb-2">Email</label>
-                    <input type="email" name="email" value="{{ old('email') }}" required class="w-full px-4 py-3 rounded-lg bg-cream/60 ring-1 ring-ink/10 focus:ring-gold focus:outline-none">
-                    @error('email') <p class="mt-1 text-xs text-red-500">{{ $message }}</p> @enderror
-                </div>
-                <div>
-                    <label class="block text-xs uppercase tracking-widest text-ink/50 mb-2">Message</label>
-                    <textarea name="message" rows="4" required class="w-full px-4 py-3 rounded-lg bg-cream/60 ring-1 ring-ink/10 focus:ring-gold focus:outline-none">{{ old('message') }}</textarea>
-                    @error('message') <p class="mt-1 text-xs text-red-500">{{ $message }}</p> @enderror
-                </div>
-                <button class="w-full py-3.5 rounded-full bg-ink text-cream font-medium hover:bg-gold hover:text-ink transition">Send Message</button>
-            </form>
-        </div>
+{{--        <div class="bg-white rounded-2xl shadow-xl p-8 sm:p-10">--}}
+{{--            @if (session('contacted'))--}}
+{{--                <div class="mb-6 rounded-xl bg-gold/15 text-golddk px-5 py-3 text-sm">{{ session('contacted') }}</div>--}}
+{{--            @endif--}}
+{{--            <form action="{{ route('contact') }}" method="POST" class="space-y-5">--}}
+{{--                @csrf--}}
+{{--                <div>--}}
+{{--                    <label class="block text-xs uppercase tracking-widest text-ink/50 mb-2">Name</label>--}}
+{{--                    <input type="text" name="name" value="{{ old('name') }}" required class="w-full px-4 py-3 rounded-lg bg-cream/60 ring-1 ring-ink/10 focus:ring-gold focus:outline-none">--}}
+{{--                    @error('name') <p class="mt-1 text-xs text-red-500">{{ $message }}</p> @enderror--}}
+{{--                </div>--}}
+{{--                <div>--}}
+{{--                    <label class="block text-xs uppercase tracking-widest text-ink/50 mb-2">Email</label>--}}
+{{--                    <input type="email" name="email" value="{{ old('email') }}" required class="w-full px-4 py-3 rounded-lg bg-cream/60 ring-1 ring-ink/10 focus:ring-gold focus:outline-none">--}}
+{{--                    @error('email') <p class="mt-1 text-xs text-red-500">{{ $message }}</p> @enderror--}}
+{{--                </div>--}}
+{{--                <div>--}}
+{{--                    <label class="block text-xs uppercase tracking-widest text-ink/50 mb-2">Message</label>--}}
+{{--                    <textarea name="message" rows="4" required class="w-full px-4 py-3 rounded-lg bg-cream/60 ring-1 ring-ink/10 focus:ring-gold focus:outline-none">{{ old('message') }}</textarea>--}}
+{{--                    @error('message') <p class="mt-1 text-xs text-red-500">{{ $message }}</p> @enderror--}}
+{{--                </div>--}}
+{{--                <button class="w-full py-3.5 rounded-full bg-ink text-cream font-medium hover:bg-gold hover:text-ink transition">Send Message</button>--}}
+{{--            </form>--}}
+{{--        </div>--}}
     </div>
 </section>
 
@@ -319,8 +319,8 @@
     <div class="mx-auto max-w-7xl px-6">
         <div class="grid md:grid-cols-4 gap-12 mb-16">
             <div class="md:col-span-1">
-                <span class="font-serif text-3xl font-semibold">Hollywood</span>
-                <span class="block text-[10px] tracking-mega uppercase text-gold">Pictures</span>
+                <span class="font-serif text-3xl font-semibold">Photos</span>
+                <span class="block text-[10px] tracking-mega uppercase text-gold">Myrtle</span>
                 <p class="mt-5 text-sm text-cream/50 leading-relaxed">Memories that last. Award-winning souvenir photography.</p>
             </div>
 
@@ -330,31 +330,31 @@
                     <li><a href="#services"  class="hover:text-gold transition">Services</a></li>
                     <li><a href="#portfolio" class="hover:text-gold transition">Portfolio</a></li>
                     <li><a href="#about"     class="hover:text-gold transition">Who We Are</a></li>
-                    <li><a href="#partners"  class="hover:text-gold transition">Our Partners</a></li>
+{{--                    <li><a href="#partners"  class="hover:text-gold transition">Our Partners</a></li>--}}
                 </ul>
             </div>
 
-            <div>
-                <h4 class="text-xs uppercase tracking-widest text-cream/40 mb-5">Get In Touch</h4>
-                <ul class="space-y-3 text-sm text-cream/70">
-                    <li><a href="#contact" class="hover:text-gold transition">Let's Work Together</a></li>
-                    <li><a href="#contact" class="hover:text-gold transition">Become a Partner</a></li>
-                    <li><a href="#newsletter" class="hover:text-gold transition">Buy Digital Pictures</a></li>
-                </ul>
-            </div>
+{{--            <div>--}}
+{{--                <h4 class="text-xs uppercase tracking-widest text-cream/40 mb-5">Get In Touch</h4>--}}
+{{--                <ul class="space-y-3 text-sm text-cream/70">--}}
+{{--                    <li><a href="#contact" class="hover:text-gold transition">Let's Work Together</a></li>--}}
+{{--                    <li><a href="#contact" class="hover:text-gold transition">Become a Partner</a></li>--}}
+{{--                    <li><a href="#newsletter" class="hover:text-gold transition">Buy Digital Pictures</a></li>--}}
+{{--                </ul>--}}
+{{--            </div>--}}
 
             <div>
                 <h4 class="text-xs uppercase tracking-widest text-cream/40 mb-5">Follow</h4>
                 <div class="flex flex-wrap gap-3">
-                    @foreach (['TikTok','Instagram','YouTube','LinkedIn','Facebook','Pinterest'] as $social)
-                        <a href="#" class="px-3 py-1.5 rounded-full text-xs ring-1 ring-white/15 text-cream/70 hover:bg-gold hover:text-ink hover:ring-gold transition">{{ $social }}</a>
+                    @foreach (['Instagram'] as $social)
+                        <a href="https://www.instagram.com/photosmyrtle?igsh=MTE1dXkxMzhmMWd0bw==" class="px-3 py-1.5 rounded-full text-xs ring-1 ring-white/15 text-cream/70 hover:bg-gold hover:text-ink hover:ring-gold transition">{{ $social }}</a>
                     @endforeach
                 </div>
             </div>
         </div>
 
         <div class="border-t border-white/10 pt-8 flex flex-col sm:flex-row justify-between gap-3 text-xs text-cream/40">
-            <p>&copy; {{ date('Y') }} Hollywood Pictures. All rights reserved.</p>
+            <p>&copy; {{ date('Y') }} Photos Myrtle. All rights reserved.</p>
             <div class="flex gap-6">
                 <a href="#" class="hover:text-cream transition">Privacy Policy</a>
                 <a href="#" class="hover:text-cream transition">Terms of Service</a>
