@@ -88,9 +88,9 @@
     {{-- Slides --}}
     <div id="heroSlides" class="absolute inset-0">
         @foreach ([
-            'https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?auto=format&fit=crop&w=1920&q=80',
-            'https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=1920&q=80',
-            'https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1920&q=80',
+            asset('images/family-steakhouse.jpeg'),
+            asset('images/friends-dinner-booth.jpeg'),
+            asset('images/family-brunch.jpeg'),
         ] as $i => $img)
             <div class="hero-slide absolute inset-0 bg-cover bg-center {{ $i === 0 ? 'opacity-100' : 'opacity-0' }}"
                  data-slide="{{ $i }}"
@@ -121,7 +121,7 @@
 <section id="about" class="py-24 sm:py-32 bg-cream">
     <div class="mx-auto max-w-6xl px-6 grid md:grid-cols-2 gap-14 items-center">
         <div class="relative">
-            <img src="{{ asset('images/my-photo-logo.jpeg') }}" alt="MY Photo logo" class="rounded-2xl shadow-2xl w-full h-auto object-contain">
+            <img src="{{ asset('images/mb-photos-logo.jpeg') }}" alt="MB Photos Myrtle Beach logo" class="rounded-2xl shadow-2xl w-full h-auto object-contain">
             <div class="absolute -bottom-6 -right-6 bg-ink text-cream rounded-2xl px-8 py-6 shadow-xl hidden sm:block">
                 <p class="font-serif text-4xl font-semibold text-gold">5+</p>
                 <p class="text-xs uppercase tracking-widest text-cream/70">Years of moments</p>
@@ -150,9 +150,9 @@
 
         <div class="grid md:grid-cols-3 gap-8">
             @foreach ([
-                ['Souvenir Photography', 'On-site photography for restaurants, resorts and hospitality venues — guests leave with a printed keepsake of their visit.', 'https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=800&q=80'],
-                ['Professional Photo Shoots', 'Families, couples, engagements and proposals — beautifully directed sessions on location or in studio.', 'https://images.unsplash.com/photo-1537633552985-df8429e8048b?auto=format&fit=crop&w=800&q=80'],
-                ['Events', 'Birthday parties, family reunions and celebrations, with photo booth rentals and instant prints available.', 'https://images.unsplash.com/photo-1492684223066-81342ee5ff30?auto=format&fit=crop&w=800&q=80'],
+                ['Souvenir Photography', 'On-site photography for restaurants, resorts and hospitality venues — guests leave with a printed keepsake of their visit.', asset('images/friends-dinner-booth.jpeg')],
+                ['Professional Photo Shoots', 'Families, couples, engagements and proposals — beautifully directed sessions on location or in studio.', asset('images/couple-booth.jpeg')],
+                ['Events', 'Birthday parties, family reunions and celebrations, with photo booth rentals and instant prints available.', asset('images/family-steakhouse.jpeg')],
             ] as $s)
                 <article class="group rounded-2xl overflow-hidden bg-coal ring-1 ring-white/5 hover:ring-gold/50 transition">
                     <div class="h-56 overflow-hidden">
@@ -184,12 +184,15 @@
 
         <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
             @foreach ([
-                'photo-1519225421980-715cb0215aed','photo-1511285560929-80b456fea0bc','photo-1469371670807-013ccf25f16a',
-                'photo-1465495976277-4387d4b0b4c6','photo-1520854221256-17451cc331bf','photo-1606800052052-a08af7148866',
-                'photo-1525258946800-98cfd641d0de','photo-1583939003579-730e3918a45a',
-            ] as $i => $id)
+                ['photoshoot-gift-promo.jpeg',   'A photoshoot from Myrtle Photos — the perfect gift'],
+                ['friends-dinner-booth.jpeg',    'Friends photographed at their dinner table'],
+                ['family-brunch.jpeg',           'Family with children enjoying brunch together'],
+                ['couple-booth.jpeg',            'Couple photographed in a restaurant booth'],
+                ['family-steakhouse.jpeg',       'Three generations gathered around the table'],
+                ['mb-photos-logo.jpeg',          'MB Photos Myrtle Beach'],
+            ] as $i => $p)
                 <div class="overflow-hidden rounded-xl {{ $i % 3 === 0 ? 'row-span-2 aspect-[3/4]' : 'aspect-square' }} group">
-                    <img src="https://images.unsplash.com/{{ $id }}?auto=format&fit=crop&w=600&q=80" alt="Portfolio image" loading="lazy" class="w-full h-full object-cover group-hover:scale-110 transition duration-700">
+                    <img src="{{ asset('images/' . $p[0]) }}" alt="{{ $p[1] }}" loading="lazy" class="w-full h-full object-cover group-hover:scale-110 transition duration-700">
                 </div>
             @endforeach
         </div>
